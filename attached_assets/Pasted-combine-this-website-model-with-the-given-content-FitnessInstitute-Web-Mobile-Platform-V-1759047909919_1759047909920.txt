@@ -1,0 +1,230 @@
+combine this website model with the given content
+
+🏋️ FitnessInstitute – Web & Mobile Platform
+🎯 Vision
+
+A web & mobile platform that provides:
+
+Personalized diet plans (cutting, bulking, maintenance).
+
+Exercise routines for different muscle groups.
+
+Calorie & macro tracking based on height, weight, and goals.
+
+Cultural adaptation for India: Since food is mostly prepared by moms, the app supports them with healthy recipes, cooking guidance, and balanced family meal planning.
+
+👥 User Roles
+👤 User (Fitness Enthusiast)
+
+Creates a profile (name, gender, age, height, weight, activity level, goal).
+
+Gets diet & exercise recommendations.
+
+Tracks calories, meals, and workouts.
+
+🧑‍🏫 Trainer / Nutritionist (Expert)
+
+Reviews user progress.
+
+Provides custom workout/diet adjustments.
+
+Uploads demo videos + form tips.
+
+🛠️ Admin (FitnessInstitute Team)
+
+Manages users & trainers.
+
+Uploads verified Indian recipes & workout routines.
+
+Ensures multilingual support for accessibility.
+
+📌 Core Features (with Mom Cooking Support)
+🔹 1. Onboarding & User Profile (L1)
+
+Collect: name, gender, age, height, weight, activity level, goal (cut, bulk, maintain).
+
+Save & view personal dashboard.
+
+Calculate BMR, TDEE, Target Calories.
+
+Recommend calories to burn (cutting), gain (bulking), or maintain.
+
+🔹 2. Smart Diet Planning (L2 – India Focused)
+
+Auto-generate a weekly diet plan tailored to the goal.
+
+Meals mapped to Indian foods: roti, dal, sabzi, rice, dosa, idli, khichdi, etc.
+
+Dynamic adjustments when user logs weight changes.
+
+Mom Integration:
+
+Each meal comes with a “Healthy Cooking Guide for Moms”:
+
+Reduce oil/ghee use.
+
+Protein enhancements (dal, paneer, eggs, sprouts, curd).
+
+Portion control tips.
+
+Family-friendly → moms cook one meal for everyone that still fits the plan.
+
+🔹 3. Diet Planner (L3 – Personalized Choices)
+
+User inputs:
+
+Budget 💰
+
+Diet preference (veg, vegan, eggetarian, non-veg)
+
+Allergies / restrictions
+
+Cooking time availability
+
+Preferred protein sources
+
+Output: daily meal plans split into breakfast, lunch, dinner, snacks + 1 cheat meal/week.
+
+🔹 4. Food & Recipe Hub (L4 – For Moms & Users)
+
+Healthy versions of Indian favorites: low-oil paratha, grilled paneer curry, steamed idli.
+
+Filters:
+
+Cooking time
+
+Veg / Non-Veg / Vegan
+
+Regional Indian foods (North, South, East, West).
+
+Mom Mode: Recipes formatted as family meals, not single-portion diets.
+
+🔹 5. Exercise Library (L4 – Workouts)
+
+Categorized by muscle group (chest, back, legs, arms, core, full body).
+
+Workout split options:
+
+Single muscle
+
+Push-pull
+
+Dual muscle
+
+Each workout → 5–6 exercises with sets/reps.
+
+Videos + Form tips (via YouTube API).
+
+Supports gym & home workout routines.
+
+🔹 6. Real-time Food Logging & Calorie Tracking (L5)
+
+Manual entry OR photo-based food recognition.
+
+AI calculates calories, macros (carbs, protein, fats), and micros.
+
+Smart swaps suggested → “Swap fried pakora for roasted chana.”
+
+Moms can log what was cooked for accurate family calorie tracking.
+
+🔹 7. Indian Mom Cooking Education (L5)
+
+Quick tips:
+
+1 spoon oil = 120 calories.
+
+Multigrain atta improves fiber & satiety.
+
+Cooking challenges:
+
+Cook 5 meals this week with < 2 tsp oil.
+
+Replace fried papad with roasted papad.
+
+Rewards for moms who consistently cook healthy meals.
+
+🔹 8. Progress & Motivation (L6)
+
+Daily calorie burn target shown.
+
+Weekly reports: weight, calories consumed, calories burned.
+
+Leaderboards & badges for:
+
+Users hitting goals.
+
+Moms contributing to healthier cooking.
+
+Points System:
+
++50 points daily login.
+
+Points for logging meals, workouts.
+
+Streak rewards & progress badges.
+
+🔄 Workflow (India-Only, CivicFix Style)
+
+User sets fitness goal (cut, bulk, maintain).
+
+App generates calorie target + Indian diet plan + workout routine.
+
+Trainer validates/customizes (optional).
+
+User logs meals & workouts (manual or via food scan).
+
+Moms log cooked meals → app recalculates nutrition.
+
+App tracks progress & shows calories to burn/eat.
+
+Rewards, streaks & leaderboards keep user + mom motivated.
+
+📊 Example Use Cases
+
+Cutting (User Target = 1800 kcal/day)
+
+Exercise: 30 min cardio + push workout.
+
+Meal: roti + dal + sabzi + curd.
+
+Mom View:
+
+Cook dal with less oil.
+
+Use multigrain roti.
+
+Add cucumber salad.
+
+Bulking (User Target = 2800 kcal/day)
+
+Exercise: compound lifts.
+
+Meal: rice + rajma + paneer curry + banana shake.
+
+Mom View:
+
+Use grilled paneer instead of fried.
+
+Add extra rajma for protein.
+
+Banana shake with milk + peanut butter.
+
+🏆 Levels of Implementation
+
+L1 – Basic MVP → User onboarding, calorie calculator, simple diet & exercise list.
+
+L2 – Indian Meal Mapping → Diet database + mom cooking tips.
+
+L3 – Food Logging → Manual logging + calorie breakdown.
+
+L4 – Recipe Hub → Indian healthy recipes, quick tips.
+
+L5 – Multilingual + Gamification → Local language recipes + streaks, rewards.
+
+L6 – Full Ecosystem → AI-based adjustments, advanced analytics, family-wide meal tracking.
+
+⚡ Differentiator
+
+Unlike MyFitnessPal or Apple Fitness, FitnessInstitute embraces Indian food culture and the role of moms in cooking, making it sustainable and practical in Indian households.
+
+Build a modern, visually engaging website with a clean layout, smooth animations, and easy navigation. Include sections for Home, About, Services/Portfolio, and Contact, with a creative and professional design style
